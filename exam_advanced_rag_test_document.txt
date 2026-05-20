@@ -1,0 +1,115 @@
+EXAM PAPER
+Document: advanced_rag_test_document.pdf
+Difficulty: Easy
+
+Name: ___________________________   Date: ____________
+
+INSTRUCTIONS: Read each question carefully.
+
+
+── SECTION A: TRUE / FALSE ──
+
+Q1. TCP is connection-oriented.
+     ( T )   ( F )
+
+Q2. UDP is connectionless.
+     ( T )   ( F )
+
+Q3. Routers direct packets between networks.
+     ( T )   ( F )
+
+Q4. Switches connect devices within a local network.
+     ( T )   ( F )
+
+Q5. Phishing is a type of malware.
+     ( T )   ( F )
+
+Q6. Encryption converts data into an unreadable format to protect confidentiality.
+     ( T )   ( F )
+
+Q7. Firewalls monitor outgoing network traffic.
+     ( T )   ( F )
+
+Q8. DevOps combines software development and IT operations.
+     ( T )   ( F )
+
+Q9. Docker is a containerization platform.
+     ( T )   ( F )
+
+Q10. Kubernetes manages virtual machines.
+     ( T )   ( F )
+
+
+── SECTION B: SHORT ANSWER ──
+
+Q11. What is the main goal of the OSI model?
+
+   _________________________________________________
+   _________________________________________________
+   _________________________________________________
+
+Q12. What is the primary function of encryption?
+
+   _________________________________________________
+   _________________________________________________
+   _________________________________________________
+
+Q13. What is the main difference between TCP and UDP?
+
+   _________________________________________________
+   _________________________________________________
+   _________________________________________________
+
+Q14. What is the purpose of a firewall?
+
+   _________________________________________________
+   _________________________________________________
+   _________________________________________________
+
+Q15. What is DevOps, and what are its key principles?
+
+   _________________________________________________
+   _________________________________________________
+   _________________________________________________
+
+Q16. What is a container, and how does it differ from a virtual machine?
+
+   _________________________________________________
+   _________________________________________________
+   _________________________________________________
+
+
+
+── ANSWER KEY (Teacher Only) ──
+
+Q1: True — TCP establishes and maintains a connection to ensure reliable data transfer.
+
+Q2: True — UDP does not establish a connection before sending data.
+
+Q3: True — Routers forward packets to their next destination on a different network.
+
+Q4: True — Switches forward packets to their destination device on the same network.
+
+Q5: False — Phishing is a type of social engineering attack that tricks users into revealing sensitive information.
+
+Q6: True — Encryption converts plaintext data into unreadable ciphertext to protect confidentiality.
+
+Q7: False — Firewalls monitor both incoming and outgoing network traffic.
+
+Q8: True — DevOps aims to improve collaboration and communication between software developers and IT operations teams.
+
+Q9: True — Docker enables developers to package, ship, and run applications in containers.
+
+Q10: False — Kubernetes manages and orchestrates containers at scale.
+
+Q11: The OSI model is a conceptual framework that helps organize and standardize computer networking. It allows devices to communicate with each other by breaking down data into manageable layers.
+
+Q12: Encryption converts plaintext data into unreadable ciphertext to protect the confidentiality of sensitive information. It ensures that only authorized parties can access the encrypted data.
+
+Q13: TCP is a connection-oriented protocol that establishes a connection before sending data, whereas UDP is a connectionless protocol that sends data without establishing a connection. TCP ensures reliable data transfer, while UDP prioritizes speed.
+
+Q14: A firewall monitors and controls incoming and outgoing network traffic based on predetermined security rules. It helps prevent unauthorized access to a network and protects against cyber threats.
+
+Q15: DevOps is a software development approach that combines software development and IT operations. Its key principles include continuous integration, continuous deployment, and continuous monitoring, which aim to improve collaboration and communication between teams.
+
+Q16: A container is a lightweight and portable package that includes an application and its dependencies. Unlike virtual machines, containers do not require a separate operating system and are more efficient in terms of resource usage.

@@ -1,0 +1,27 @@
+What are the advantages of cloud computing?
+Explain virtualization
+What are the cloud deployment models?
+What is Docker?
+What are the three cloud service models?
+
+
+
+What technologies are used in DevOps?
+Create a short study guide from the document
+Explain cloud computing in simple words
+Compare containers and virtual machines
+Summarize the cybersecurity section
+What is Docker?
+Explain Kubernetes
+What is CI/CD?
+What is the role of a router?
+Explain the difference between TCP and UDP
+What are the layers of the OSI model?
+Give examples of AI applications
+Explain Natural Language Processing
+What is the difference between AI and Machine Learning?
+What is multi-factor authentication?
+What is phishing?
+What are the three cloud service models?
+Explain the difference between public cloud and private cloud
+What are the advantages of cloud computing?
